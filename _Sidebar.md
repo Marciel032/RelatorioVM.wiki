@@ -4,4 +4,4 @@
 ### Seções
 [Filtros](https://github.com/Marciel032/RelatorioVM/wiki/FiltroRelatorio)
 
-Tabela
+[Tabela de conteúdo](https://github.com/Marciel032/RelatorioVM/wiki/TabelaConteudoRelatorio)
