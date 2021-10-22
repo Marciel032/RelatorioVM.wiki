@@ -2,6 +2,7 @@
 [ColunaRelatorio](https://github.com/Marciel032/RelatorioVM/wiki/ColunaRelatorioAtributo)
 
 ### Interfaces
+[IElementoRelatorioVM](https://github.com/Marciel032/RelatorioVM/wiki/IElementoRelatorioVM)
 
 
 ### Seções
