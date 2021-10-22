@@ -1,5 +1,6 @@
 Esta interface permite a implementação de elementos personalizados, para a aplicação em que o componente foi instalado.
 
+###Implementação
 ```csharp
 public class ElementoCustomizado : IElementoRelatorioVM
 {
@@ -15,3 +16,10 @@ public class ElementoCustomizado : IElementoRelatorioVM
 	}
 }
 ```
+
+###Utilização
+```csharp
+construtorRelatrio
+   .AdicionarComponenteCustomizado(new ComponenteCustomizado());
+```
+
