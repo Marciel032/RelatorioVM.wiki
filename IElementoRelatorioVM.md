@@ -1,0 +1,1 @@
+Esta interface permite a implementação de elementos personalizados, para a aplicação em que o componente foi instalado.
