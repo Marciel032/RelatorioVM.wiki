@@ -20,6 +20,6 @@ public class ElementoCustomizado : IElementoRelatorioVM
 ###Utilização
 ```csharp
 construtorRelatrio
-   .AdicionarComponenteCustomizado(new ComponenteCustomizado());
+   .AdicionarComponenteCustomizado(new ComponenteCustomizado("Titulo customizado"));
 ```
 
